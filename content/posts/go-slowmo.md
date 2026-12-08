@@ -5,7 +5,7 @@ draft: false
 tags: ['Go', 'eBPF', 'not-so-n00b']
 ---
 
-Being a Go dev for some time, my curiosity in Go's runtime has been gradually built up to the point where I long for more mental grasp than roughly knowing a concept or two. With this in mind, I spent the past few months building [go-slowmo](https://kailunli.me/go-slowmo), some simple visualization around Go's GMP scheduling model, which hopefully provides myself and others another way to look into that part of the Go runtime.
+Being a Go dev for some time, my curiosity in Go's runtime has been gradually built up to the point where I long for more mental grasp than roughly knowing a concept or two. With this in mind, I spent the past few months building [go-slowmo](https://kailunli.com/go-slowmo), some simple visualization around Go's GMP scheduling model, which hopefully provides myself and others another way to look into that part of the Go runtime.
 
 ## The idea
 
